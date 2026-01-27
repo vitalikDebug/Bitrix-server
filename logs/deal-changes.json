@@ -1,0 +1,26 @@
+[
+  {
+    "dealId": "26",
+    "dealTitle": "сделка от 15:43 проверка ondealupdate",
+    "stageId": "PREPARATION",
+    "stageName": "📋 Подготовка",
+    "domain": "b24-271qj7.bitrix24.ru",
+    "opportunity": "22222222.00",
+    "currencyId": "RUB",
+    "movedBy": "1",
+    "movedTime": "2026-01-27T12:10:13+03:00",
+    "timestamp": "2026-01-27T09:10:14.682Z"
+  },
+  {
+    "dealId": "12",
+    "dealTitle": "anime67",
+    "stageId": "NEW",
+    "stageName": "📝 Новая",
+    "domain": "b24-271qj7.bitrix24.ru",
+    "opportunity": "10000000.00",
+    "currencyId": "RUB",
+    "movedBy": "1",
+    "movedTime": "2026-01-27T12:29:38+03:00",
+    "timestamp": "2026-01-27T09:29:40.882Z"
+  }
+]
